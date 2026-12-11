@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+dataset/
+obs_tmp/
+*.zip
+*.part
+
+deploy.prototxt
+res10_300x300_ssd_iter_140000.caffemodel
+output_*
